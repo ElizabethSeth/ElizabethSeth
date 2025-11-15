@@ -69,64 +69,6 @@ Right now I’m especially interested in:
 ![Kibana](https://img.shields.io/badge/Kibana-005571?logo=kibana&logoColor=white)
 ![DAX](https://img.shields.io/badge/DAX-2E7D32)
 
----
-
-## ⭐ Highlighted Projects
-
-### 1️⃣ Strategic Report Knowledge Extraction System (SR-KES) 📑🤖  
-**Pernod Ricard – 2024–2026**
-
-> AI-powered system to extract structured **financial, ESG, brand and governance metrics** from annual & sustainability reports.
-
-- Built **end-to-end pipeline**: PDF ingestion → vectorization (Qdrant) → LLM-based extraction → structured KPI delivery  
-- Designed **prompt-driven question groups** (Revenue, Debt, ESG, Governance, etc.) using **typed Pydantic schemas**  
-- Implemented **semantic retrieval** and **LLM answer ranking** to minimize hallucinations and duplicates  
-- Automated export to **Excel multi-sheet reports** for downstream BI  
-- Delivered insights into **Power BI dashboards** for competitive KPI comparison across companies and years  
-
-**Tech:** `Python` · `Qdrant` · `OpenAI` · `LangChain` · `Pydantic` · `Pandas` · `FastAPI` · `Streamlit` · `Power BI`  
-
-<!-- Optional future repo link:
-[🔗 Project repo](#)
--->
-
----
-
-### 2️⃣ CvFinder – AI-Powered Candidate Search System 🧬💼  
-**Pernod Ricard**
-
-> Semantic search engine over internal CV archives for faster, smarter talent discovery.
-
-- Designed & developed **semantic CV retrieval** based on job briefs or keywords  
-- Used **OpenAI / Ollama embeddings** + **Qdrant** for high-accuracy similarity search  
-- Built **FastAPI backend** for scoring & ranking with confidence levels  
-- Created a **Gradio interface** so recruiters can use the tool with no technical knowledge  
-- Containerized services with **Docker** and deployed to **GCP Cloud Run** via **Cloud Build CI/CD**  
-
-**Outcome:** Reduced manual candidate search time and standardized early screening using semantic matching instead of keyword filters.
-
-**Tech:** `FastAPI` · `Gradio` · `Qdrant` · `OpenAI/Ollama` · `Python` · `Docker` · `GCP (Cloud Run, Artifact Registry, Cloud Build)`
-
----
-
-### 3️⃣ Talent Acquisition & HR Analytics Dashboards 📊  
-
-**Talent Acquisition KPI Dashboard (2024–2025)**  
-- Built analytical model for **recruitment pipeline metrics**, diversity, internal mobility & hiring velocity  
-- Implemented **DAX** measures for time-to-fill, conversion, recruiter workload balance  
-- Enabled HR leadership to drive **workforce planning** and recruitment efficiency
-
-**Performance Evaluation Analytics (2025)**  
-- Analyzed evaluation distributions by **contract type, business unit, role**  
-- Identified patterns to support **early talent development** strategies
-
-**Talent Event Spend Analysis (ROI Dashboard) (2025)**  
-- Consolidated **spend, attendance & conversion** into one reporting model  
-- Helped identify **high-ROI events** for student outreach, internships & alternance
-
-**Tech:** `Power BI` · `DAX` · `SQL` · `Data Modeling`  
-
----
 
 ## 🧭 Experience Timeline
 
